@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<SqlWorkbenchSqlProject xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="ADSE2509_SQLSVR2022">
+  <Items>
+    <LogicalFolder Name="Connections" Type="2" Sorted="true">
+      <Items>
+        <ConnectionNode Name="desktop-3tr61kf\sqlexpress:DESKTOP-3TR61KF\USER">
+          <Created>2026-04-27T11:54:07.5692207+03:00</Created>
+          <Type>SQL</Type>
+          <Server>desktop-3tr61kf\sqlexpress</Server>
+          <UserName />
+          <Authentication>Windows Authentication</Authentication>
+          <InitialDB>AdventureWorksDW2025</InitialDB>
+          <LoginTimeout>15</LoginTimeout>
+          <TrustServerCertificate>True</TrustServerCertificate>
+          <EncryptionOption>True</EncryptionOption>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - Query</ApplicationName>
+        </ConnectionNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Queries" Type="0" Sorted="true">
+      <Items>
+        <FileNode Name="sess03_into2-sqlsvr.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:desktop-3tr61kf\sqlexpress:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>desktop-3tr61kf\sqlexpress</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>sess03_into2-sqlsvr.sql</FullPath>
+        </FileNode>
+        <FileNode Name="sess04_introduction_to_tsql.sql.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:desktop-3tr61kf\sqlexpress:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>desktop-3tr61kf\sqlexpress</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>sess04_introduction_to_tsql.sql.sql</FullPath>
+        </FileNode>
+        <FileNode Name="sess05_create_and_manageDB.sql.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:desktop-3tr61kf\sqlexpress:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>desktop-3tr61kf\sqlexpress</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>sess05_create_and_manageDB.sql.sql</FullPath>
+        </FileNode>
+        <FileNode Name="sess06_creating_tables.sql.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:desktop-3tr61kf\sqlexpress:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>desktop-3tr61kf\sqlexpress</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>sess06_creating_tables.sql.sql</FullPath>
+        </FileNode>
+        <FileNode Name="sess08_accessing_data.sql.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:desktop-3tr61kf\sqlexpress:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>desktop-3tr61kf\sqlexpress</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>sess08_accessing_data.sql.sql</FullPath>
+        </FileNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">
+      <Items />
+    </LogicalFolder>
+  </Items>
+</SqlWorkbenchSqlProject>
